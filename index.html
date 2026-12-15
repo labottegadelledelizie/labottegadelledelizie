@@ -1,27 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>La Bottega delle Delizie | Pasta Fresca, Tortellini e Gastronomia a Renazzo (FE)</title>
+
 <meta name="description" content="Dal 1998 pasta fresca artigianale, gastronomia e dolci tipici emiliani a Renazzo. Tortellini, cappellacci, lasagne e specialità preparate ogni giorno con ingredienti selezionati.">
 
 <meta name="keywords" content="pasta fresca Renazzo, tortellini Renazzo, gastronomia Renazzo, pasta fresca Cento, gastronomia Cento, tortellini Ferrara, cappellacci Ferrara">
 
 <meta property="og:title" content="La Bottega delle Delizie">
-
 <meta property="og:description" content="Pasta fresca artigianale, gastronomia e dolci tipici emiliani dal 1998.">
-
 <meta property="og:image" content="https://www.labottegadelledelizie.com/negozio-esterno.jpg">
-
 <meta property="og:url" content="https://www.labottegadelledelizie.com">
-
 <meta property="og:type" content="website">
 
 <link rel="canonical" href="https://www.labottegadelledelizie.com/">
-<meta name="msvalidate.01" content="16AF645EC97ECBA48B59D055B4AB168A" />
-<meta name="google-site-verification" content="fOa7B__ASE5G_OsS4hXmF87S7sAS4HaIVcTJ-NqNGTU" />
-  <style>
+<link rel="icon" type="image/png" href="logo.png">
+
+<meta name="msvalidate.01" content="16AF645EC97ECBA48B59D055B4AB168A">
+<meta name="google-site-verification" content="fOa7B__ASE5G_OsS4hXmF87S7sAS4HaIVcTJ-NqNGTU">
+
+<style>
 
 *{
 margin:0;
@@ -30,10 +32,14 @@ box-sizing:border-box;
 }
 
 body{
-font-family: Arial, sans-serif;
+font-family:Arial,sans-serif;
 background:#f8f2ea;
 color:#3b1f14;
 line-height:1.6;
+}
+
+html{
+scroll-behavior:smooth;
 }
 
 header{
@@ -95,7 +101,7 @@ max-width:700px;
 font-size:72px;
 line-height:0.95;
 margin-bottom:25px;
-font-family: Georgia, serif;
+font-family:Georgia,serif;
 }
 
 .hero p{
@@ -126,6 +132,11 @@ background:#8b2b12;
 color:white;
 }
 
+.btn-outline{
+border:1px solid white;
+color:white;
+}
+
 .section{
 padding:90px 8%;
 }
@@ -134,7 +145,7 @@ padding:90px 8%;
 font-size:42px;
 margin-bottom:25px;
 color:#8b2b12;
-font-family: Georgia, serif;
+font-family:Georgia,serif;
 }
 
 .grid{
@@ -177,7 +188,181 @@ margin:80px 8%;
 
 .highlight h2{
 color:white;
+font-family:Georgia,serif;
+font-size:42px;
+margin-bottom:20px;
 }
+
+/* SEZIONE ORARI DI APERTURA */
+
+.hours-section{
+padding:30px 8% 90px;
+scroll-margin-top:25px;
+}
+
+.hours-heading{
+text-align:center;
+margin-bottom:40px;
+}
+
+.hours-heading h2{
+font-family:Georgia,serif;
+font-size:42px;
+color:#8b2b12;
+margin-bottom:12px;
+}
+
+.hours-heading p{
+font-size:17px;
+}
+
+.hours-container{
+max-width:1000px;
+margin:0 auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+align-items:start;
+}
+
+.hours-card{
+background:white;
+border-radius:22px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.hours-card h3{
+font-family:Georgia,serif;
+font-size:26px;
+color:#8b2b12;
+margin-bottom:15px;
+}
+
+.opening-status{
+display:inline-flex;
+align-items:center;
+gap:9px;
+font-size:15px;
+font-weight:bold;
+padding:8px 15px;
+border-radius:30px;
+margin-bottom:20px;
+background:#f0ede8;
+color:#555;
+}
+
+.opening-status.is-open{
+background:#e8f4e9;
+color:#246c35;
+}
+
+.opening-status.is-closed{
+background:#faeae5;
+color:#8b2b12;
+}
+
+.status-dot{
+width:9px;
+height:9px;
+border-radius:50%;
+background:currentColor;
+}
+
+.hours-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+padding:12px 0;
+border-bottom:1px solid #eee5db;
+}
+
+.hours-row:last-child{
+border-bottom:none;
+}
+
+.hours-day{
+font-weight:500;
+}
+
+.hours-time{
+font-weight:bold;
+text-align:right;
+white-space:nowrap;
+}
+
+.hours-row.today{
+color:#8b2b12;
+background:#f8f2ea;
+border-radius:8px;
+padding:12px 8px;
+}
+
+.today-hours{
+font-size:14px;
+margin-top:20px;
+color:#70574a;
+}
+
+.holiday-card{
+background:#8b2b12;
+color:white;
+border-radius:22px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.holiday-card h3{
+font-family:Georgia,serif;
+font-size:26px;
+margin-bottom:8px;
+}
+
+.holiday-subtitle{
+font-size:14px;
+opacity:.85;
+margin-bottom:18px;
+}
+
+.holiday-card .hours-row{
+border-bottom:1px solid rgba(255,255,255,.25);
+}
+
+.holiday-card .hours-row:last-child{
+border-bottom:none;
+}
+
+.holiday-note{
+font-size:12px;
+font-weight:normal;
+opacity:.85;
+}
+
+.hours-container.no-holidays{
+max-width:600px;
+}
+
+.hours-contact{
+text-align:center;
+margin-top:35px;
+}
+
+.hours-contact a{
+color:#8b2b12;
+font-weight:bold;
+text-decoration:none;
+}
+
+.hours-contact a:hover{
+text-decoration:underline;
+}
+
+[hidden]{
+display:none!important;
+}
+
+/* FOOTER */
 
 footer{
 background:#2d140d;
@@ -227,54 +412,57 @@ font-size:18px;
 display:none;
 }
 
+.section{
+padding:60px 6%;
+}
+
+.section h2,
+.highlight h2,
+.hours-heading h2{
+font-size:34px;
+}
+
+.highlight{
+margin:40px 6%;
+padding:45px 7%;
+}
+
+.hours-section{
+padding:25px 6% 60px;
+}
+
+.hours-container{
+grid-template-columns:1fr;
+}
+
+.hours-card,
+.holiday-card{
+padding:22px;
+}
+
+.hours-row{
+font-size:15px;
+}
+
+.whatsapp-float{
+width:60px;
+height:60px;
+right:18px;
+bottom:18px;
+}
+
 }
 
 </style>
 
 </head>
+
 <body>
-
-<div id="avviso-chiusura" style="
-background:#8b2b1b;
-color:white;
-text-align:center;
-padding:14px 45px 14px 15px;
-font-size:16px;
-font-weight:600;
-position:relative;
-z-index:9999;
-">
-📅 Chiusure straordinarie negozio:
-<strong>1 giugno</strong> e <strong>10 giugno 2026</strong>.
-Per informazioni e ordini:
-<a href="https://wa.me/3933318097263" style="color:white;text-decoration:underline;font-weight:700;">WhatsApp</a>
-oppure
-<a href="tel:+39051900604" style="color:white;text-decoration:underline;font-weight:700;">051 900604</a>.
-
-<span onclick="document.getElementById('avviso-chiusura').style.display='none';"
-style="
-position:absolute;
-right:15px;
-top:8px;
-cursor:pointer;
-font-size:22px;
-">
-×
-</span>
-</div>
-
-<script>
-  const oggi = new Date();
-  const fineAvviso = new Date('2026-06-11T00:00:00');
-  if (oggi >= fineAvviso) {
-    document.getElementById('avviso-chiusura').style.display = 'none';
-  }
-</script>
 
 <header>
 
 <div class="logo">
-<img src="logo.png">
+<img src="logo.png" alt="Logo La Bottega delle Delizie">
 <span>La Bottega delle Delizie</span>
 </div>
 
@@ -308,6 +496,10 @@ Ordina su WhatsApp
 Contattaci
 </a>
 
+<a class="btn btn-outline" href="#orari">
+Orari di apertura
+</a>
+
 </div>
 
 </div>
@@ -322,7 +514,7 @@ Contattaci
 
 <div class="card">
 
-<img src="tortelloni.jpeg">
+<img src="tortelloni.jpeg" alt="Tortelloni di zucca artigianali" loading="lazy">
 
 <div class="card-content">
 
@@ -338,7 +530,7 @@ Una delle specialità più amate della tradizione ferrarese, preparati artigiana
 
 <div class="card">
 
-<img src="banco-gastronomia.jpeg">
+<img src="banco-gastronomia.jpeg" alt="Banco della gastronomia fresca" loading="lazy">
 
 <div class="card-content">
 
@@ -354,7 +546,7 @@ Lasagne, pasta fresca, secondi e preparazioni quotidiane pensate per portare in 
 
 <div class="card">
 
-<img src="banco-dolci.jpeg">
+<img src="banco-dolci.jpeg" alt="Dolci artigianali della Bottega" loading="lazy">
 
 <div class="card-content">
 
@@ -380,6 +572,141 @@ Dalla Tenerina ferrarese alle crostate e specialità della tradizione preparate 
 La Bottega delle Delizie nasce dall’amore per la cucina artigianale emiliana.
 Ogni giorno prepariamo pasta fresca, gastronomia e dolci con lavorazioni genuine e attenzione alla qualità.
 </p>
+
+</section>
+
+<!-- ORARI DI APERTURA -->
+
+<section class="hours-section" id="orari">
+
+<div class="hours-heading">
+
+<h2>Ti aspettiamo in Bottega</h2>
+
+<p>Via di Renazzo 58/B – Renazzo (FE)</p>
+
+</div>
+
+<div class="hours-container" id="hours-container">
+
+<div class="hours-card">
+
+<h3>Orari di apertura</h3>
+
+<div class="opening-status" id="opening-status" role="status">
+<span class="status-dot"></span>
+<span id="status-text">Verifica orario...</span>
+</div>
+
+<div class="hours-row" data-day="1">
+<span class="hours-day">Lunedì</span>
+<span class="hours-time">08:00 – 13:00</span>
+</div>
+
+<div class="hours-row" data-day="2">
+<span class="hours-day">Martedì</span>
+<span class="hours-time">08:00 – 13:00</span>
+</div>
+
+<div class="hours-row" data-day="3">
+<span class="hours-day">Mercoledì</span>
+<span class="hours-time">08:00 – 13:00</span>
+</div>
+
+<div class="hours-row" data-day="4">
+<span class="hours-day">Giovedì</span>
+<span class="hours-time">08:00 – 13:00<br>16:00 – 19:00</span>
+</div>
+
+<div class="hours-row" data-day="5">
+<span class="hours-day">Venerdì</span>
+<span class="hours-time">08:00 – 13:00<br>16:00 – 19:00</span>
+</div>
+
+<div class="hours-row" data-day="6">
+<span class="hours-day">Sabato</span>
+<span class="hours-time">08:00 – 13:00<br>16:00 – 19:00</span>
+</div>
+
+<div class="hours-row" data-day="0">
+<span class="hours-day">Domenica</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<p class="today-hours" id="today-hours"></p>
+
+<noscript>
+<p>Consulta anche gli orari straordinari prima della visita.</p>
+</noscript>
+
+</div>
+
+<div class="holiday-card" id="holiday-card">
+
+<h3>Orari straordinari</h3>
+
+<p class="holiday-subtitle">
+Festività e aperture speciali
+</p>
+
+<div id="holiday-list">
+
+<div class="hours-row">
+<span>Domenica 20 dicembre</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<div class="hours-row">
+<span>Giovedì 24 dicembre</span>
+<span class="hours-time">08:45 – 17:00<br><span class="holiday-note">Orario continuato</span></span>
+</div>
+
+<div class="hours-row">
+<span>Venerdì 25 dicembre</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<div class="hours-row">
+<span>Sabato 26 dicembre</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<div class="hours-row">
+<span>Domenica 27 dicembre</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<div class="hours-row">
+<span>Giovedì 31 dicembre</span>
+<span class="hours-time">08:45 – 17:00<br><span class="holiday-note">Orario continuato</span></span>
+</div>
+
+<div class="hours-row">
+<span>Venerdì 1 gennaio 2027</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+<div class="hours-row">
+<span>Mercoledì 6 gennaio 2027</span>
+<span class="hours-time">Chiuso</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hours-contact">
+
+<p>
+Per informazioni e prenotazioni:
+<a href="tel:+39051900604">051 900604</a>
+oppure
+<a href="https://wa.me/393318097263">WhatsApp</a>.
+</p>
+
+</div>
 
 </section>
 
@@ -412,17 +739,341 @@ Produzione artigianale emiliana dal 1998
 </p>
 
 <p style="margin-top:10px;">
-<a href="/sitemap.xml" style="color:white;">Sitemap XML</a>
+<a href="/sitemap.xml">Sitemap XML</a>
 &nbsp;|&nbsp;
-<a href="mailto:info@labottegadelledelizie.com" style="color:white;">Contatti</a>
+<a href="mailto:info@labottegadelledelizie.com">Contatti</a>
+&nbsp;|&nbsp;
+<a href="#orari">Orari di apertura</a>
 </p>
 
 </footer>
 
-</footer>
-<a class="whatsapp-float" href="https://wa.me/393318097263">
+<a class="whatsapp-float"
+href="https://wa.me/393318097263"
+aria-label="Contattaci su WhatsApp">
 ✆
 </a>
+
+<script>
+
+/* ========================================
+   ORARI ORDINARI
+   0 = Domenica, 1 = Lunedì ... 6 = Sabato
+   ======================================== */
+
+const regularHours = {
+  0: [],
+  1: [["08:00","13:00"]],
+  2: [["08:00","13:00"]],
+  3: [["08:00","13:00"]],
+  4: [["08:00","13:00"],["16:00","19:00"]],
+  5: [["08:00","13:00"],["16:00","19:00"]],
+  6: [["08:00","13:00"],["16:00","19:00"]]
+};
+
+/* ========================================
+   ORARI STRAORDINARI
+   Formato data: AAAA-MM-GG
+   [] = Chiuso tutto il giorno
+   ======================================== */
+
+const specialHours = {
+
+  "2026-12-20": [],
+
+  "2026-12-24": [
+    ["08:45","17:00"]
+  ],
+
+  "2026-12-25": [],
+
+  "2026-12-26": [],
+
+  "2026-12-27": [],
+
+  "2026-12-31": [
+    ["08:45","17:00"]
+  ],
+
+  "2027-01-01": [],
+
+  "2027-01-06": []
+
+};
+
+/* FUSO ORARIO ITALIANO */
+
+function getItalianTime(){
+
+  const parts = new Intl.DateTimeFormat("en-GB",{
+    timeZone:"Europe/Rome",
+    year:"numeric",
+    month:"2-digit",
+    day:"2-digit",
+    hour:"2-digit",
+    minute:"2-digit",
+    hourCycle:"h23"
+  }).formatToParts(new Date());
+
+  const values = Object.fromEntries(
+    parts.map(part => [part.type,part.value])
+  );
+
+  const date = `${values.year}-${values.month}-${values.day}`;
+
+  const weekday = new Date(
+    date+"T12:00:00Z"
+  ).getUTCDay();
+
+  return {
+    date:date,
+    weekday:weekday,
+    minutes:Number(values.hour)*60+Number(values.minute)
+  };
+
+}
+
+function toMinutes(time){
+
+  const [hours,minutes] = time.split(":").map(Number);
+
+  return hours*60+minutes;
+
+}
+
+function formatHours(hours){
+
+  if(hours.length===0){
+    return "Chiuso";
+  }
+
+  return hours.map(
+    interval => `${interval[0]} – ${interval[1]}`
+  ).join(" / ");
+
+}
+
+/* AGGIORNAMENTO AUTOMATICO STATO NEGOZIO */
+
+function updateOpeningStatus(){
+
+  const now = getItalianTime();
+
+  const isSpecial = Object.prototype.hasOwnProperty.call(
+    specialHours,now.date
+  );
+
+  const hours = isSpecial
+    ? specialHours[now.date]
+    : regularHours[now.weekday];
+
+  const isOpen = hours.some(interval =>
+    now.minutes >= toMinutes(interval[0]) &&
+    now.minutes < toMinutes(interval[1])
+  );
+
+  const status = document.getElementById("opening-status");
+  const statusText = document.getElementById("status-text");
+  const todayHours = document.getElementById("today-hours");
+
+  status.classList.toggle("is-open",isOpen);
+  status.classList.toggle("is-closed",!isOpen);
+
+  statusText.textContent = isOpen
+    ? "Aperto ora"
+    : "Chiuso ora";
+
+  todayHours.textContent =
+    (isSpecial ? "Oggi – orario straordinario: " : "Oggi: ")
+    + formatHours(hours);
+
+  document.querySelectorAll("[data-day]").forEach(row => {
+
+    row.classList.toggle(
+      "today",
+      Number(row.dataset.day)===now.weekday && !isSpecial
+    );
+
+  });
+
+}
+
+/* CALENDARIO FESTIVO AUTOMATICO */
+
+function updateHolidayList(){
+
+  const today = getItalianTime().date;
+
+  const holidayCard = document.getElementById("holiday-card");
+  const holidayList = document.getElementById("holiday-list");
+  const container = document.getElementById("hours-container");
+
+  const upcoming = Object.entries(specialHours)
+    .filter(([date]) => date >= today)
+    .sort(([a],[b]) => a.localeCompare(b));
+
+  holidayList.replaceChildren();
+
+  holidayCard.hidden = upcoming.length===0;
+
+  container.classList.toggle(
+    "no-holidays",
+    upcoming.length===0
+  );
+
+  upcoming.forEach(([date,hours]) => {
+
+    const label = new Intl.DateTimeFormat("it-IT",{
+      weekday:"long",
+      day:"numeric",
+      month:"long",
+      timeZone:"Europe/Rome"
+    }).format(new Date(date+"T12:00:00Z"));
+
+    const row = document.createElement("div");
+    row.className = "hours-row";
+
+    const day = document.createElement("span");
+    day.textContent =
+      label.charAt(0).toUpperCase()+label.slice(1);
+
+    const time = document.createElement("span");
+    time.className = "hours-time";
+    time.textContent = formatHours(hours);
+
+    if(hours.length===1){
+
+      const duration =
+        toMinutes(hours[0][1])-toMinutes(hours[0][0]);
+
+      if(duration>=420){
+
+        const note = document.createElement("span");
+        note.className = "holiday-note";
+        note.textContent = "Orario continuato";
+
+        time.appendChild(document.createElement("br"));
+        time.appendChild(note);
+
+      }
+
+    }
+
+    row.append(day,time);
+    holidayList.appendChild(row);
+
+  });
+
+}
+
+/* DATI STRUTTURATI SEO */
+
+function updateStructuredData(){
+
+  const days = [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ];
+
+  const today = getItalianTime().date;
+
+  const openingHoursSpecification =
+    Object.entries(regularHours).flatMap(([day,hours]) =>
+      hours.map(([opens,closes]) => ({
+        "@type":"OpeningHoursSpecification",
+        "dayOfWeek":"https://schema.org/"+days[Number(day)],
+        "opens":opens,
+        "closes":closes
+      }))
+    );
+
+  const specialOpeningHoursSpecification =
+    Object.entries(specialHours)
+      .filter(([date]) => date>=today)
+      .flatMap(([date,hours]) => {
+
+        const intervals = hours.length
+          ? hours
+          : [["00:00","00:00"]];
+
+        return intervals.map(([opens,closes]) => ({
+          "@type":"OpeningHoursSpecification",
+          "validFrom":date,
+          "validThrough":date,
+          "opens":opens,
+          "closes":closes
+        }));
+
+      });
+
+  const data = {
+    "@context":"https://schema.org",
+    "@type":"FoodEstablishment",
+    "@id":"https://www.labottegadelledelizie.com/#negozio",
+    "name":"La Bottega delle Delizie",
+    "legalName":"La Bottega delle Delizie di Pasini Erika",
+    "url":"https://www.labottegadelledelizie.com/",
+    "image":"https://www.labottegadelledelizie.com/negozio-esterno.jpg",
+    "logo":"https://www.labottegadelledelizie.com/logo.png",
+    "telephone":"+39051900604",
+    "email":"info@labottegadelledelizie.com",
+    "vatID":"IT02067090387",
+    "foundingDate":"1998",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Via di Renazzo 58/B",
+      "addressLocality":"Cento",
+      "addressRegion":"FE",
+      "postalCode":"44045",
+      "addressCountry":"IT"
+    },
+    "openingHoursSpecification":openingHoursSpecification,
+    "specialOpeningHoursSpecification":specialOpeningHoursSpecification
+  };
+
+  let script = document.getElementById("business-schema");
+
+  if(!script){
+
+    script = document.createElement("script");
+    script.id = "business-schema";
+    script.type = "application/ld+json";
+    document.head.appendChild(script);
+
+  }
+
+  script.textContent = JSON.stringify(data);
+
+}
+
+/* AVVIO E AGGIORNAMENTO OGNI MINUTO */
+
+function refreshHours(){
+
+  updateOpeningStatus();
+  updateHolidayList();
+  updateStructuredData();
+
+}
+
+refreshHours();
+
+setInterval(refreshHours,60000);
+
+document.addEventListener("visibilitychange",function(){
+
+  if(!document.hidden){
+    refreshHours();
+  }
+
+});
+
+</script>
 
 </body>
 </html>
