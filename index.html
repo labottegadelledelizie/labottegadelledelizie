@@ -1095,6 +1095,153 @@ document.addEventListener("visibilitychange",function(){
 });
 
 </script>
+<!-- POPUP NATALIZIO 2026 -->
 
+<style>
+#natale-popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.70);
+  z-index:99999;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  backdrop-filter:blur(4px);
+}
+
+.natale-box{
+  position:relative;
+  width:100%;
+  max-width:650px;
+  max-height:90vh;
+  overflow:auto;
+  background:#f8f2ea;
+  border-radius:18px;
+  box-shadow:0 20px 70px rgba(0,0,0,.4);
+}
+
+.natale-box img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.natale-close{
+  position:absolute;
+  top:12px;
+  right:12px;
+  width:38px;
+  height:38px;
+  border:0;
+  border-radius:50%;
+  background:white;
+  color:#8b2b12;
+  font-size:26px;
+  cursor:pointer;
+  z-index:2;
+  box-shadow:0 2px 10px rgba(0,0,0,.2);
+}
+
+.natale-actions{
+  padding:18px;
+  text-align:center;
+}
+
+.natale-actions a{
+  display:inline-block;
+  background:#8b2b12;
+  color:white;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+@media(max-width:600px){
+  #natale-popup{
+    padding:12px;
+  }
+
+  .natale-box{
+    max-height:92vh;
+    border-radius:12px;
+  }
+}
+</style>
+
+<div id="natale-popup"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Orari delle festività">
+
+  <div class="natale-box">
+
+    <button class="natale-close"
+            onclick="chiudiNatale()"
+            aria-label="Chiudi">
+      &times;
+    </button>
+
+    <img src="natale-bottega.jpg"
+         alt="Buone feste da Erika e lo staff de La Bottega delle Delizie">
+
+    <div class="natale-actions">
+
+      <a href="#orari" onclick="chiudiNatale()">
+        Consulta tutti gli orari
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+(function(){
+
+  const popup = document.getElementById("natale-popup");
+
+  const oggi = new Intl.DateTimeFormat("sv-SE",{
+    timeZone:"Europe/Rome",
+    year:"numeric",
+    month:"2-digit",
+    day:"2-digit"
+  }).format(new Date());
+
+  window.chiudiNatale = function(){
+    popup.style.display = "none";
+    document.body.style.overflow = "";
+    sessionStorage.setItem("natale2026","chiuso");
+  };
+
+  if(
+    oggi >= "2026-12-18" &&
+    oggi < "2027-01-07" &&
+    !sessionStorage.getItem("natale2026")
+  ){
+    setTimeout(function(){
+      popup.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    },800);
+  }
+
+  popup.addEventListener("click",function(e){
+    if(e.target === popup){
+      chiudiNatale();
+    }
+  });
+
+  document.addEventListener("keydown",function(e){
+    if(e.key === "Escape" && popup.style.display === "flex"){
+      chiudiNatale();
+    }
+  });
+
+})();
+</script>
+
+<!-- FINE POPUP NATALIZIO -->
 </body>
 </html>
